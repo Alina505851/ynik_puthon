@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+
+# MNIST dataset cache
+data/
+
+# Output images and local datasets
+*.png
+*.jpg
+*.jpeg
+*.csv
